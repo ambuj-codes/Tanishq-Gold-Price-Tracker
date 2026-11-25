@@ -1,7 +1,7 @@
 ========================================
  OFFICIAL TANISHQ 22K GOLD RATE UPDATE
-Checked On      : 24-Nov-2026 at 07:27 PM IST
-22K Gold Rate   : ₹11,765.00 per gram
+Checked On      : 25-Nov-2026 at 06:42 PM IST
+22K Gold Rate   : ₹11,350.00 per gram
 Alert Threshold : ₹13,750.00 per gram
-Status          : ALERT: Price is ₹1,985.00 BELOW threshold (₹13,750.00)!
+Status          : ALERT: Price is ₹2,400.00 BELOW threshold (₹13,750.00)!
 Source          : Tanishq Official (https://www.tanishq.co.in/gold-rate.html)
